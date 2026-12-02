@@ -21,6 +21,16 @@ Neighboring passages bend back (**reverse**) where they pass perihelion, at near
 * **Reversal line** — one of the 23 lines traced by the shared reversal positions of neighboring passages, where passage after passage runs flat or reverses before climbing again; set by the Metonic cycle, about 7.4° apart near the eclipse zone, sliding toward the opening edge.
 * **Lunar tetrad** — four total lunar eclipses in a row; occurs when two reversal lines fall within the total lunar eclipse window at the same time.
 
+## Interactive charts
+
+Open in a web browser (they may take a few seconds to load):
+
+* [Quarton Passages Sun-Node](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Quarton%20Passages%20Sun-Node.html)
+* [Quarton Passages Sun-Node Extended 1500-2500](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Quarton%20Passages%20Sun-Node%20Extended%201500-2500.html)
+* [All Passages Sun-Node with Jump Tools](https://mslave231.github.io/Dec26_Quarton_Report/Charts/All%20Passages%20Sun-Node%20with%20Jump%20Tools.html)
+* [Quarton Orphan Cycles](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Quarton%20Orphan%20Cycles.html)
+* [Half Saros Jump Sun-Node Change](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Half%20Saros%20Jump%20Sun-Node%20Change.html)
+
 ## Repository contents
 
 | Path | Contents |
@@ -28,16 +38,16 @@ Neighboring passages bend back (**reverse**) where they pass perihelion, at near
 | `Outputs/Quarton Detail.csv` | Every eclipse (145,356) with its date, time, type, γ, magnitude, Passage #, Lane, Orphan (Head/Tail), true and mirrored Sun–node distance, and DE441 geometry (Moon parallax and distance, Earth–Sun distance, the Moon's and Earth's mean and true anomalies) |
 | `Outputs/Quarton Passages Summary.csv` | One row per passage (3,167): lane, first and last eclipse, life, eclipses, Missing Quarton Eclipses and orphans at each end, the orphan cycles they belong to, and Earth's true anomaly at the passage's first and last new or full moon |
 | `Outputs/Reversal Line Slope - Whole Stretches.xlsx` | Whole-path measurements of the reversal-line slope behind Tables 1 and 2 and Appendix C of the report: every 1,000-year period, the step mixes for 10 to 1,000 paths and unlimited (chosen by days and by true anomaly), and the slope each gives |
-| `Charts/Quarton Passages Sun-Node.html` | Interactive chart of every passage by Sun–node distance (Figures 1, 2 and 6 to 10 of the report). Use **Show** to mark total (●) and annular (○) eclipses, lunar tetrads, and Quarton passages with orphans at their start and end. Dashed lines mark the approximate total solar (±11.8°) and total lunar (±6.0°) windows |
-| `Charts/Quarton Passages Sun-Node Extended 1500-2500.html` | The Quarton Passages Sun–Node chart from 1500 to 2500 with each passage's line continued past the eclipse window through every new and full moon, on the folded −90° to +90° scale (Figure 3). It shows all 23 reversal lines; a toggle highlights any Metonic series (every 235 synodic months, ten Quarton steps) |
-| `Charts/All Passages Sun-Node with Jump Tools.html` | The passages chart with jump tools (Figure 4 and Section 4.5). Click an eclipse to measure jumps between eclipses, test a jump from the ends of every passage, or draw a repeating pattern of up to eight jumps |
-| `Charts/Quarton Orphan Cycles.html` | Every Quarton orphan in time order, grouped into the 112 head and tail orphan cycles (Figure 5) |
-| `Charts/Half Saros Jump Sun-Node Change.html` | The average Sun–node change of the 111.5-synodic-month (half Saros) jump across the catalog, split by where Earth is in its orbit, and the slide of the reversal positions from one passage to the next (Section 6.1) |
+| `Charts/Quarton Passages Sun-Node.html` | Interactive chart of every passage by Sun–node distance (Figures 1, 2 and 6 to 10 of the report). Use **Show** to mark total (●) and annular (○) eclipses, lunar tetrads, and Quarton passages with orphans at their start and end. Dashed lines mark the approximate total solar (±11.8°) and total lunar (±6.0°) windows ([open the chart](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Quarton%20Passages%20Sun-Node.html)) |
+| `Charts/Quarton Passages Sun-Node Extended 1500-2500.html` | The Quarton Passages Sun–Node chart from 1500 to 2500 with each passage's line continued past the eclipse window through every new and full moon, on the folded −90° to +90° scale (Figure 3). It shows all 23 reversal lines; a toggle highlights any Metonic series (every 235 synodic months, ten Quarton steps) ([open the chart](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Quarton%20Passages%20Sun-Node%20Extended%201500-2500.html)) |
+| `Charts/All Passages Sun-Node with Jump Tools.html` | The passages chart with jump tools (Figure 4 and Section 4.5). Click an eclipse to measure jumps between eclipses, test a jump from the ends of every passage, or draw a repeating pattern of up to eight jumps ([open the chart](https://mslave231.github.io/Dec26_Quarton_Report/Charts/All%20Passages%20Sun-Node%20with%20Jump%20Tools.html)) |
+| `Charts/Quarton Orphan Cycles.html` | Every Quarton orphan in time order, grouped into the 112 head and tail orphan cycles (Figure 5) ([open the chart](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Quarton%20Orphan%20Cycles.html)) |
+| `Charts/Half Saros Jump Sun-Node Change.html` | The average Sun–node change of the 111.5-synodic-month (half Saros) jump across the catalog, split by where Earth is in its orbit, and the slide of the reversal positions from one passage to the next (Section 6.1) ([open the chart](https://mslave231.github.io/Dec26_Quarton_Report/Charts/Half%20Saros%20Jump%20Sun-Node%20Change.html)) |
 | `Report/` | The report (PDF; [doi:10.5281/zenodo.24763809](https://doi.org/10.5281/zenodo.24763809)) |
 | `DATA_DICTIONARY.md` | Column definitions for the `Outputs/` files |
 | `LICENSE`, `LICENSE-DATA`, `CITATION.cff` | Licenses (MIT for the chart code; CC BY 4.0 for data, report and documentation) and citation metadata |
 
-The charts are single HTML files: open one in a web browser (an internet connection is needed only for fonts). Drag to zoom, double-click to zoom out, and click a legend entry to hide it.
+The charts are single HTML files. Open them online with the links below, or download one and open it in a web browser (an internet connection is needed only for fonts). Drag to zoom, double-click to zoom out, and click a legend entry to hide it.
 
 Not included: the full eclipse catalog, the stride lanes and the scripts that build them, which are in the earlier report's repository (linked above). `Outputs/Quarton Detail.csv` is that repository's `Outputs/Stride Calculation.csv` with the passage, lane and orphan columns of this report added (see `DATA_DICTIONARY.md`).
 
