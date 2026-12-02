@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use these data or charts, please cite the report below."
+title: "Perihelion's Imprint on Eclipses: Sun-Node Reversal Lines and Long-Term Cycles Understood Using Quarton Passages: data and charts"
+type: dataset
+authors:
+  - family-names: Slavik
+    given-names: Matt
+version: 1.0.0
+license: CC-BY-4.0
+# repository-code: "https://github.com/..."   <- add this repository's GitHub address once it exists
+# doi: 10.5281/zenodo.XXXXXXX                   <- add the report's Zenodo DOI once it exists
+abstract: >-
+  Data and interactive charts for a study of 145,356 solar and lunar eclipses from -13198 to +17189 (JPL DE441),
+  stepped by the Quarton (23.5 synodic months) into 3,167 passages. The passages reverse at perihelion on 23
+  Sun-node reversal lines set by the Metonic cycle, which slide toward the opening edge ever faster as the
+  synodic/draconic ratio falls; the lines produce 112 alternating cycles of Quarton orphans and set the timing
+  of lunar tetrads and the flat stretches of Saros and Inex series.
+keywords:
+  - solar eclipses
+  - lunar eclipses
+  - Quarton
+  - Octon
+  - Metonic cycle
+  - perihelion
+  - lunar tetrads
+  - Saros
+  - Inex
+  - DE441
+references:
+  - type: report
+    title: "An Eclipse Stride Pattern with Off-Stride Eclipses Forming Alternating Cycles and Sharing Intervals over 30,000 Years"
+    authors:
+      - family-names: Slavik
+        given-names: Matt
+    year: 2026
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.24141851
+    url: "https://doi.org/10.5281/zenodo.24141851"
+    repository-code: "https://github.com/mslave231/Eclipse-stride-pattern-with-off-stride-eclipses-sharing-intervals-and-forming-lt-cycles"
+preferred-citation:
+  type: report
+  title: "Perihelion's Imprint on Eclipses: Sun-Node Reversal Lines and Long-Term Cycles Understood Using Quarton Passages"
+  authors:
+    - family-names: Slavik
+      given-names: Matt
+  year: 2026
+  month: 12
